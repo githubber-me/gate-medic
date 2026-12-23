@@ -1,0 +1,25 @@
+{
+  "name": "gate-medic",
+  "version": "0.1.0",
+  "description": "An overnight crew of agents that repairs pull requests failing the SonarQube quality gate.",
+  "scripts": {
+    "start": "node bin/gate-medic.mjs run",
+    "report": "node bin/gate-medic.mjs report",
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "coverage": "node --test --experimental-test-coverage \"test/**/*.test.mjs\""
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "gate-medic": "bin/gate-medic.mjs"
+  }
+}

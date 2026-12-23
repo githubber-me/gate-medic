@@ -1,0 +1,4 @@
+node_modules/
+.medic/
+lcov.info
+.env

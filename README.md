@@ -84,8 +84,11 @@ prepared workload, not organic ones from a team.
 
 - Verified by the automated tests: the workflow, guardrails, hollow-out check, crash and resume,
   and the morning report, against a real git remote with stand-ins for GitHub, SonarQube and Tirion.
-- Not yet verified against the live services: the SonarQube Cloud API calls in `src/sonar.mjs` and
-  the Tirion command-line flags in `src/config.mjs`. Check both before a long run.
+- Checked against a public SonarQube Cloud project: the pull request analysis and quality gate
+  calls in `src/sonar.mjs` return the fields the crew reads. The issue and uncovered-file calls
+  answered without error but with no data, so their parsing is unconfirmed.
+- Not yet verified: the Tirion command-line flags in `src/config.mjs`, and a full run against a
+  live repository. Check both before a long run.
 
 ## How this was built
 
